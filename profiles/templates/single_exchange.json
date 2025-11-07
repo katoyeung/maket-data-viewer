@@ -1,0 +1,15 @@
+{
+  "profile_name": "single_exchange_template",
+  "description": "Template for single exchange configuration",
+  "exchanges": [
+    {
+      "name": "binance",
+      "websocket_url": "",
+      "symbols": ["BTCUSDT", "ETHUSDT"]
+    }
+  ],
+  "update_interval_ms": 500,
+  "disruptor_buffer_size": 1024,
+  "enable_latency_metrics": true
+}
+

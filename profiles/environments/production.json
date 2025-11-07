@@ -1,0 +1,29 @@
+{
+  "profile_name": "production",
+  "description": "Production configuration with all supported exchanges",
+  "exchanges": [
+    {
+      "name": "binance",
+      "websocket_url": "",
+      "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BNBUSDT","ASTERUSDT"]
+    },
+    {
+      "name": "okx",
+      "websocket_url": "",
+      "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "OKBUSDT"]
+    },
+    {
+      "name": "bitget",
+      "websocket_url": "",
+      "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "BGBUSDT"]
+    },
+    {
+      "name": "hashkey",
+      "websocket_url": "",
+      "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "HSKUSDT"]
+    }
+  ],
+  "update_interval_ms": 100,
+  "disruptor_buffer_size": 2048,
+  "enable_latency_metrics": true
+}

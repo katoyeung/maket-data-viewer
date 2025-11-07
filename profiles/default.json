@@ -1,0 +1,14 @@
+{
+  "profile_name": "default",
+  "exchanges": [
+    {
+      "name": "binance",
+      "websocket_url": "",
+      "symbols": ["BTCUSDT", "ETHUSDT"]
+    }
+  ],
+  "update_interval_ms": 500,
+  "disruptor_buffer_size": 1024,
+  "enable_latency_metrics": true
+}
+

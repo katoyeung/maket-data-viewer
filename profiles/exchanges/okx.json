@@ -1,0 +1,15 @@
+{
+  "profile_name": "okx",
+  "description": "OKX exchange base configuration",
+  "exchanges": [
+    {
+      "name": "okx",
+      "websocket_url": "",
+      "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "OKBUSDT"]
+    }
+  ],
+  "update_interval_ms": 500,
+  "disruptor_buffer_size": 1024,
+  "enable_latency_metrics": true
+}
+

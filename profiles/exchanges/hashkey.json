@@ -1,0 +1,15 @@
+{
+  "profile_name": "hashkey",
+  "description": "HashKey exchange base configuration",
+  "exchanges": [
+    {
+      "name": "hashkey",
+      "websocket_url": "",
+      "symbols": ["BTCUSDT", "ETHUSDT", "SOLUSDT", "HSKUSDT"]
+    }
+  ],
+  "update_interval_ms": 500,
+  "disruptor_buffer_size": 1024,
+  "enable_latency_metrics": true
+}
+
